@@ -1,0 +1,28 @@
+# Dependencies & build outputs
+node_modules/
+dist/
+.vite/
+*.tsbuildinfo
+
+# Foundry artifacts
+contracts/out/
+contracts/cache/
+contracts/broadcast/
+
+# Secrets, wallets & local handoff (NEVER commit)
+.env
+.env.*
+!.env.example
+.wallets/
+*.key
+*.pem
+*secret*
+HANDOFF.md
+
+# Demo recordings & scratch
+demo/
+*.mp4
+*.webm
+*.log
+.DS_Store
+Thumbs.db
